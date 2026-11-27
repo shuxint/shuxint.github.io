@@ -157,7 +157,7 @@ redirect_from:
       <h2>Awards</h2>
       <ul class="cv-plain-list">
         <li>Top Finalist, <a href="https://www.enar.org/">ENAR</a> (a top biostatistics conference) —
-          <a href="https://www.enar.org/meetings/spring2025/program/datafest_submission.cfm">2025 DataFest</a>
+          2025 DataFest
           <ul class="cv-sublist">
             <li><em>"The Interaction Effect Between Antihypertensive Medication and Depressive Symptoms on
               Uncontrolled Hypertension Using Regression Survey Analysis and Random Forest Tree Approach,"</em>
